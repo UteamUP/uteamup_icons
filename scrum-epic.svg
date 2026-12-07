@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1655A6" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="scrum-epic-title" scrum-epic-desc">
+  <title id="scrum-epic-title">Scrum epic</title>
+  <desc id="scrum-epic-desc">A stack of three flat, offset rhombus layers, the Scrum epic symbol: one large piece of work broken into thinner slices.</desc>
+  <metadata>{"label_en":"Scrum epic","label_is":"Scrum-epic","category":"Scrum","category_is":"Scrum","tags":["Scrum","Agile","Epic","Backlog"]}</metadata>
+  <path d="m12 3 9 4.5-9 4.5L3 7.5 12 3Zm-8.5 9L12 16.25 20.5 12m-17 4.25L12 20.5l8.5-4.25"/>
+</svg>
